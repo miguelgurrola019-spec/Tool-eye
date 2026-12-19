@@ -632,6 +632,7 @@ def main() -> None:
             "15": text_utilities,
             "16": time_tools,
             "17": about,
+            "18":  rm
         }
         if choice == "0":
             print(paint("\nEYE TOOL cerrado. Bye.", GREEN + BOLD))
